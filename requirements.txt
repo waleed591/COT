@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+requests
+yfinance
+numpy
+openai
+Pillow
+google-genai>=0.3.0
+openai>=1.40
+requests>=2.31
